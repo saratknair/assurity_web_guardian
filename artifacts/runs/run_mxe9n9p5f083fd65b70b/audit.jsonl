@@ -1,0 +1,1 @@
+{"ts":"2026-12-08T05:37:03.597Z","correlationId":"cor_mxe9n9p675acc92ceaea","runId":"run_mxe9n9p5f083fd65b70b","type":"migration","reason":"test-manifest.specPath is repo-relative","detail":"Absolute specPath is not written; older manifests are sanitized at publish."}
