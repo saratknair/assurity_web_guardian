@@ -38,7 +38,8 @@
     "run_mx9mreow8aedcbbb3889",
     "run_mxb0me9l8c56a878f33c",
     "run_mxcgejg776882a81a8c8",
-    "run_mxe9n9p5f083fd65b70b"
+    "run_mxe9n9p5f083fd65b70b",
+    "run_mxfiadbk59c6c736ec29"
   ],
   "findings": {
     "https://assurity.nz/business-analysis/|desktop|link-name": {
@@ -48,8 +49,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -84,12 +85,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/business-analysis/|desktop|target-size": {
       "fingerprint": "https://assurity.nz/business-analysis/|desktop|target-size",
@@ -98,8 +100,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -134,12 +136,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/business-analysis/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/business-analysis/|mobile|button-name",
@@ -148,8 +151,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -184,12 +187,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/business-analysis/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/business-analysis/|mobile|link-name",
@@ -198,8 +202,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -234,12 +238,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/business-analysis/|mobile|target-size": {
       "fingerprint": "https://assurity.nz/business-analysis/|mobile|target-size",
@@ -248,8 +253,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -284,12 +289,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|desktop|link-name": {
       "fingerprint": "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|desktop|link-name",
@@ -298,8 +304,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -334,12 +340,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|button-name",
@@ -348,8 +355,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -384,12 +391,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|link-name",
@@ -398,8 +406,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -434,12 +442,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|desktop|link-name": {
       "fingerprint": "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|desktop|link-name",
@@ -448,8 +457,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -484,12 +493,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|button-name",
@@ -498,8 +508,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -534,12 +544,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|link-name",
@@ -548,8 +559,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -584,12 +595,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/careers/|desktop|label": {
       "fingerprint": "https://assurity.nz/careers/|desktop|label",
@@ -598,8 +610,8 @@
       "viewport": "desktop",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -634,12 +646,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/careers/|desktop|link-name": {
       "fingerprint": "https://assurity.nz/careers/|desktop|link-name",
@@ -648,8 +661,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -684,12 +697,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/careers/|desktop|select-name": {
       "fingerprint": "https://assurity.nz/careers/|desktop|select-name",
@@ -698,8 +712,8 @@
       "viewport": "desktop",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -734,12 +748,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/careers/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/careers/|mobile|button-name",
@@ -748,8 +763,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -784,12 +799,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/careers/|mobile|label": {
       "fingerprint": "https://assurity.nz/careers/|mobile|label",
@@ -798,8 +814,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -834,12 +850,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/careers/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/careers/|mobile|link-name",
@@ -848,8 +865,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -884,12 +901,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/careers/|mobile|select-name": {
       "fingerprint": "https://assurity.nz/careers/|mobile|select-name",
@@ -898,8 +916,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -934,12 +952,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/case-studies/|desktop|link-name": {
       "fingerprint": "https://assurity.nz/case-studies/|desktop|link-name",
@@ -948,8 +967,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -984,12 +1003,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/case-studies/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/case-studies/|mobile|button-name",
@@ -998,8 +1018,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1034,12 +1054,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/case-studies/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/case-studies/|mobile|link-name",
@@ -1048,8 +1069,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1084,12 +1105,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/contact/|desktop|color-contrast": {
       "fingerprint": "https://assurity.nz/contact/|desktop|color-contrast",
@@ -1098,8 +1120,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 38,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 39,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1138,10 +1160,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1152,8 +1175,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1188,12 +1211,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/contact/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/contact/|mobile|button-name",
@@ -1202,8 +1226,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1238,12 +1262,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/contact/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/contact/|mobile|color-contrast",
@@ -1252,8 +1277,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 38,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 39,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1292,10 +1317,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1306,8 +1332,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1342,12 +1368,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/engagement-models/|desktop|link-name": {
       "fingerprint": "https://assurity.nz/engagement-models/|desktop|link-name",
@@ -1356,8 +1383,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1392,12 +1419,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/engagement-models/|desktop|target-size": {
       "fingerprint": "https://assurity.nz/engagement-models/|desktop|target-size",
@@ -1406,8 +1434,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1442,12 +1470,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/engagement-models/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/engagement-models/|mobile|button-name",
@@ -1456,8 +1485,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1492,12 +1521,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/engagement-models/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/engagement-models/|mobile|link-name",
@@ -1506,8 +1536,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1542,12 +1572,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/engagement-models/|mobile|target-size": {
       "fingerprint": "https://assurity.nz/engagement-models/|mobile|target-size",
@@ -1556,8 +1587,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1592,12 +1623,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/performance-testing/|desktop|link-name": {
       "fingerprint": "https://assurity.nz/performance-testing/|desktop|link-name",
@@ -1606,8 +1638,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1642,12 +1674,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/performance-testing/|desktop|target-size": {
       "fingerprint": "https://assurity.nz/performance-testing/|desktop|target-size",
@@ -1656,8 +1689,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1692,12 +1725,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/performance-testing/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/performance-testing/|mobile|button-name",
@@ -1706,8 +1740,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1742,12 +1776,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/performance-testing/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/performance-testing/|mobile|link-name",
@@ -1756,8 +1791,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1792,12 +1827,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/performance-testing/|mobile|target-size": {
       "fingerprint": "https://assurity.nz/performance-testing/|mobile|target-size",
@@ -1806,8 +1842,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1842,12 +1878,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/software-quality-services/|desktop|link-name": {
       "fingerprint": "https://assurity.nz/software-quality-services/|desktop|link-name",
@@ -1856,8 +1893,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1892,12 +1929,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/software-quality-services/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/software-quality-services/|mobile|button-name",
@@ -1906,8 +1944,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1942,12 +1980,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/software-quality-services/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/software-quality-services/|mobile|link-name",
@@ -1956,8 +1995,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1992,12 +2031,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/|desktop|link-name": {
       "fingerprint": "https://assurity.nz/|desktop|link-name",
@@ -2006,8 +2046,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2042,12 +2082,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/|desktop|nested-interactive": {
       "fingerprint": "https://assurity.nz/|desktop|nested-interactive",
@@ -2056,8 +2097,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2092,12 +2133,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/|mobile|button-name": {
       "fingerprint": "https://assurity.nz/|mobile|button-name",
@@ -2106,8 +2148,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2142,12 +2184,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/|mobile|color-contrast",
@@ -2174,10 +2217,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/|mobile|link-name",
@@ -2186,8 +2229,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2222,12 +2265,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/|mobile|nested-interactive": {
       "fingerprint": "https://assurity.nz/|mobile|nested-interactive",
@@ -2236,8 +2280,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-06T23:11:15.635Z",
-      "occurrenceCount": 34,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 35,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2272,12 +2316,13 @@
         "run_mx4du2d9aeef1df1cbe8",
         "run_mx67tbptc7714e1ea906",
         "run_mx9mreow8aedcbbb3889",
-        "run_mxcgejg776882a81a8c8"
+        "run_mxcgejg776882a81a8c8",
+        "run_mxfiadbk59c6c736ec29"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxcgejg776882a81a8c8",
-      "resolvedRun": "run_mxe9n9p5f083fd65b70b",
-      "resolutionDate": "2026-12-08T05:37:03.598Z"
+      "state": "new",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/business-analysis/|desktop|visual-diff": {
       "fingerprint": "https://assurity.nz/business-analysis/|desktop|visual-diff",
@@ -2286,8 +2331,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 38,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 39,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2326,10 +2371,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2340,8 +2386,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 38,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 39,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2380,10 +2426,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2394,8 +2441,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 38,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 39,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2434,10 +2481,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2448,8 +2496,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 38,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 39,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2488,10 +2536,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2502,8 +2551,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 38,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 39,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2542,10 +2591,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2556,8 +2606,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -2595,10 +2645,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2609,8 +2660,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -2648,10 +2699,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2662,8 +2714,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -2701,10 +2753,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2715,8 +2768,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -2754,10 +2807,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2768,8 +2822,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -2807,10 +2861,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2821,8 +2876,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -2860,10 +2915,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2874,8 +2930,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -2913,10 +2969,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2927,8 +2984,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -2966,10 +3023,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2980,8 +3038,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3019,10 +3077,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3033,8 +3092,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3072,10 +3131,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3086,8 +3146,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3125,10 +3185,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3139,8 +3200,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3178,10 +3239,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3192,8 +3254,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3231,10 +3293,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3245,8 +3308,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3284,10 +3347,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3298,8 +3362,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-08T05:37:03.598Z",
-      "occurrenceCount": 37,
+      "lastSeen": "2026-12-09T02:27:21.596Z",
+      "occurrenceCount": 38,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3337,10 +3401,11 @@
         "run_mx9mreow8aedcbbb3889",
         "run_mxb0me9l8c56a878f33c",
         "run_mxcgejg776882a81a8c8",
-        "run_mxe9n9p5f083fd65b70b"
+        "run_mxe9n9p5f083fd65b70b",
+        "run_mxfiadbk59c6c736ec29"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
+      "lastSeenRun": "run_mxfiadbk59c6c736ec29",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3359,10 +3424,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/business-analysis/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/business-analysis/|mobile|color-contrast",
@@ -3379,10 +3444,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|desktop|color-contrast": {
       "fingerprint": "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|desktop|color-contrast",
@@ -3399,10 +3464,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|color-contrast",
@@ -3419,10 +3484,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|desktop|color-contrast": {
       "fingerprint": "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|desktop|color-contrast",
@@ -3439,10 +3504,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|color-contrast",
@@ -3459,10 +3524,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/careers/|desktop|color-contrast": {
       "fingerprint": "https://assurity.nz/careers/|desktop|color-contrast",
@@ -3479,10 +3544,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/careers/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/careers/|mobile|color-contrast",
@@ -3499,10 +3564,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/case-studies/|desktop|color-contrast": {
       "fingerprint": "https://assurity.nz/case-studies/|desktop|color-contrast",
@@ -3519,10 +3584,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/case-studies/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/case-studies/|mobile|color-contrast",
@@ -3539,10 +3604,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/engagement-models/|desktop|color-contrast": {
       "fingerprint": "https://assurity.nz/engagement-models/|desktop|color-contrast",
@@ -3559,10 +3624,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/engagement-models/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/engagement-models/|mobile|color-contrast",
@@ -3579,10 +3644,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/performance-testing/|desktop|color-contrast": {
       "fingerprint": "https://assurity.nz/performance-testing/|desktop|color-contrast",
@@ -3599,10 +3664,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/performance-testing/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/performance-testing/|mobile|color-contrast",
@@ -3619,10 +3684,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/software-quality-services/|desktop|color-contrast": {
       "fingerprint": "https://assurity.nz/software-quality-services/|desktop|color-contrast",
@@ -3639,10 +3704,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/software-quality-services/|mobile|color-contrast": {
       "fingerprint": "https://assurity.nz/software-quality-services/|mobile|color-contrast",
@@ -3659,10 +3724,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/|desktop|color-contrast": {
       "fingerprint": "https://assurity.nz/|desktop|color-contrast",
@@ -3679,10 +3744,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/|desktop|check:http",
@@ -3699,10 +3764,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/|desktop|check:nav",
@@ -3719,10 +3784,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/|mobile|check:http",
@@ -3739,10 +3804,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/|mobile|check:nav",
@@ -3759,10 +3824,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/software-quality-services/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/software-quality-services/|desktop|check:http",
@@ -3779,10 +3844,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/software-quality-services/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/software-quality-services/|desktop|check:nav",
@@ -3799,10 +3864,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/software-quality-services/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/software-quality-services/|mobile|check:http",
@@ -3819,10 +3884,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/software-quality-services/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/software-quality-services/|mobile|check:nav",
@@ -3839,10 +3904,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/performance-testing/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/performance-testing/|desktop|check:http",
@@ -3859,10 +3924,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/performance-testing/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/performance-testing/|desktop|check:nav",
@@ -3879,10 +3944,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/performance-testing/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/performance-testing/|mobile|check:http",
@@ -3899,10 +3964,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/performance-testing/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/performance-testing/|mobile|check:nav",
@@ -3919,10 +3984,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/business-analysis/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/business-analysis/|desktop|check:http",
@@ -3939,10 +4004,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/business-analysis/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/business-analysis/|desktop|check:nav",
@@ -3959,10 +4024,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/business-analysis/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/business-analysis/|mobile|check:http",
@@ -3979,10 +4044,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/business-analysis/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/business-analysis/|mobile|check:nav",
@@ -3999,10 +4064,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/case-studies/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/case-studies/|desktop|check:http",
@@ -4019,10 +4084,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/case-studies/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/case-studies/|desktop|check:nav",
@@ -4039,10 +4104,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/case-studies/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/case-studies/|mobile|check:http",
@@ -4059,10 +4124,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/case-studies/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/case-studies/|mobile|check:nav",
@@ -4079,10 +4144,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/careers/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/careers/|desktop|check:http",
@@ -4099,10 +4164,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/careers/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/careers/|desktop|check:nav",
@@ -4119,10 +4184,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/careers/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/careers/|mobile|check:http",
@@ -4139,10 +4204,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/careers/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/careers/|mobile|check:nav",
@@ -4159,10 +4224,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/contact/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/contact/|desktop|check:http",
@@ -4179,10 +4244,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/contact/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/contact/|desktop|check:nav",
@@ -4199,10 +4264,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/contact/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/contact/|mobile|check:http",
@@ -4219,10 +4284,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/contact/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/contact/|mobile|check:nav",
@@ -4239,10 +4304,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/engagement-models/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/engagement-models/|desktop|check:http",
@@ -4259,10 +4324,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/engagement-models/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/engagement-models/|desktop|check:nav",
@@ -4279,10 +4344,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/engagement-models/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/engagement-models/|mobile|check:http",
@@ -4299,10 +4364,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/engagement-models/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/engagement-models/|mobile|check:nav",
@@ -4319,10 +4384,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|desktop|check:http",
@@ -4339,10 +4404,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|desktop|check:nav",
@@ -4359,10 +4424,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|check:http",
@@ -4379,10 +4444,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/capability/software-quality-services/test-automation-engineering/|mobile|check:nav",
@@ -4399,10 +4464,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|desktop|check:http": {
       "fingerprint": "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|desktop|check:http",
@@ -4419,10 +4484,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|desktop|check:nav": {
       "fingerprint": "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|desktop|check:nav",
@@ -4439,10 +4504,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|check:http": {
       "fingerprint": "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|check:http",
@@ -4459,10 +4524,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     },
     "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|check:nav": {
       "fingerprint": "https://assurity.nz/capability/software-quality-accelerators/exmonitoring/|mobile|check:nav",
@@ -4479,10 +4544,10 @@
         "run_mxb0me9l8c56a878f33c",
         "run_mxe9n9p5f083fd65b70b"
       ],
-      "state": "new",
+      "state": "resolved",
       "lastSeenRun": "run_mxe9n9p5f083fd65b70b",
-      "resolvedRun": null,
-      "resolutionDate": null
+      "resolvedRun": "run_mxfiadbk59c6c736ec29",
+      "resolutionDate": "2026-12-09T02:27:21.596Z"
     }
   }
 }
