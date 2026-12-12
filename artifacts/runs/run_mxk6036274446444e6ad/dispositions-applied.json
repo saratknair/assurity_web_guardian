@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "runId": "run_mxk6036274446444e6ad",
+  "finishedAt": "2026-12-12T08:41:34.852Z",
+  "status": "applied",
+  "logDigest": "6f574fc81e2baca2",
+  "entries": [
+    {
+      "id": "dsp_220ff9409c78d62b",
+      "decision": "ignore",
+      "scope": "site-rule",
+      "matcher": {
+        "pageUrl": "",
+        "viewport": "",
+        "ruleId": "visual-diff",
+        "cssTarget": ""
+      },
+      "reason": "Baseline Fix",
+      "reviewer": "Sarat Nair",
+      "at": "2026-11-16T02:44:34.923Z",
+      "undoes": null,
+      "source": "admin-gui"
+    }
+  ]
+}
