@@ -51,7 +51,8 @@
     "run_mxs1pc7t4fbdcb90ef69",
     "run_mxth335jd189691c1c5f",
     "run_mxuup1hkfe43ec96c39a",
-    "run_mxwawey179ecf2310ca9"
+    "run_mxwawey179ecf2310ca9",
+    "run_mxxwqnzw65c558ba3e50"
   ],
   "findings": {
     "https://assurity.nz/business-analysis/|desktop|link-name": {
@@ -61,8 +62,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -104,10 +105,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -118,8 +120,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -161,10 +163,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -175,8 +178,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -218,10 +221,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -232,8 +236,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -275,10 +279,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -289,8 +294,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -332,10 +337,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -346,8 +352,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -389,10 +395,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -403,8 +410,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -446,10 +453,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -460,8 +468,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -503,10 +511,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -517,8 +526,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -560,10 +569,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -574,8 +584,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -617,10 +627,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -631,8 +642,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -674,10 +685,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -688,8 +700,8 @@
       "viewport": "desktop",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -731,10 +743,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -745,8 +758,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -788,10 +801,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -802,8 +816,8 @@
       "viewport": "desktop",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -845,10 +859,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -859,8 +874,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -902,10 +917,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -916,8 +932,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -959,10 +975,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -973,8 +990,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1016,10 +1033,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1030,8 +1048,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1073,10 +1091,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1087,8 +1106,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1130,10 +1149,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1144,8 +1164,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1187,10 +1207,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1201,8 +1222,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1244,10 +1265,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1258,8 +1280,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 51,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 52,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1311,10 +1333,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1325,8 +1348,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1368,10 +1391,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1382,8 +1406,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1425,10 +1449,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1439,8 +1464,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 51,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 52,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1492,10 +1517,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1506,8 +1532,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1549,10 +1575,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1563,8 +1590,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1606,10 +1633,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1620,8 +1648,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1663,10 +1691,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1677,8 +1706,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1720,10 +1749,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1734,8 +1764,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1777,10 +1807,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1791,8 +1822,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1834,10 +1865,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1848,8 +1880,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1891,10 +1923,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1905,8 +1938,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -1948,10 +1981,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -1962,8 +1996,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2005,10 +2039,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2019,8 +2054,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2062,10 +2097,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2076,8 +2112,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2119,10 +2155,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2133,8 +2170,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2176,10 +2213,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2190,8 +2228,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2233,10 +2271,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2247,8 +2286,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2290,10 +2329,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2304,8 +2344,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2347,10 +2387,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2361,8 +2402,8 @@
       "viewport": "desktop",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2404,10 +2445,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2418,8 +2460,8 @@
       "viewport": "mobile",
       "impact": "critical",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2461,10 +2503,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2475,8 +2518,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-18T21:01:45.195Z",
-      "occurrenceCount": 20,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 21,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2497,12 +2540,13 @@
         "run_mxoq5asj5adde7cccade",
         "run_mxpu78yg00709d3d1dac",
         "run_mxqralfmbbccb6fb3dfa",
-        "run_mxth335jd189691c1c5f"
+        "run_mxth335jd189691c1c5f",
+        "run_mxxwqnzw65c558ba3e50"
       ],
-      "state": "resolved",
-      "lastSeenRun": "run_mxth335jd189691c1c5f",
-      "resolvedRun": "run_mxuup1hkfe43ec96c39a",
-      "resolutionDate": "2026-12-19T20:11:17.183Z"
+      "state": "new",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
+      "resolvedRun": null,
+      "resolutionDate": null
     },
     "https://assurity.nz/|mobile|link-name": {
       "fingerprint": "https://assurity.nz/|mobile|link-name",
@@ -2511,8 +2555,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2554,10 +2598,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2568,8 +2613,8 @@
       "viewport": "mobile",
       "impact": "serious",
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 41,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 42,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2611,10 +2656,11 @@
         "run_mxlhgo0i94d9afc54f1b",
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2625,8 +2671,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 51,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 52,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2678,10 +2724,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2692,8 +2739,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 51,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 52,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2745,10 +2792,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2759,8 +2807,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 51,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 52,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2812,10 +2860,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2826,8 +2875,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 51,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 52,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2879,10 +2928,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2893,8 +2943,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T22:29:23.562Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 51,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 52,
       "runsSeen": [
         "run_mw5jpa783ab13fb2feeb",
         "run_mw5kszth9581d6e80fcd",
@@ -2946,10 +2996,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -2960,8 +3011,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3012,10 +3063,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3026,8 +3078,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3078,10 +3130,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3092,8 +3145,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3144,10 +3197,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3158,8 +3212,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3210,10 +3264,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3224,8 +3279,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3276,10 +3331,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3290,8 +3346,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3342,10 +3398,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3356,8 +3413,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3408,10 +3465,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3422,8 +3480,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3474,10 +3532,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3488,8 +3547,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3540,10 +3599,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3554,8 +3614,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3606,10 +3666,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3620,8 +3681,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3672,10 +3733,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3686,8 +3748,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3738,10 +3800,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3752,8 +3815,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3804,10 +3867,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3818,8 +3882,8 @@
       "viewport": "desktop",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3870,10 +3934,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
@@ -3884,8 +3949,8 @@
       "viewport": "mobile",
       "impact": null,
       "firstSeen": "2026-11-06T23:00:17.529Z",
-      "lastSeen": "2026-12-20T20:32:39.530Z",
-      "occurrenceCount": 50,
+      "lastSeen": "2026-12-21T23:31:34.878Z",
+      "occurrenceCount": 51,
       "runsSeen": [
         "run_mw5kszth9581d6e80fcd",
         "run_mw6vgpahe99614b4412a",
@@ -3936,10 +4001,11 @@
         "run_mxs1pc7t4fbdcb90ef69",
         "run_mxth335jd189691c1c5f",
         "run_mxuup1hkfe43ec96c39a",
-        "run_mxwawey179ecf2310ca9"
+        "run_mxwawey179ecf2310ca9",
+        "run_mxxwqnzw65c558ba3e50"
       ],
       "state": "recurring",
-      "lastSeenRun": "run_mxwawey179ecf2310ca9",
+      "lastSeenRun": "run_mxxwqnzw65c558ba3e50",
       "resolvedRun": null,
       "resolutionDate": null
     },
